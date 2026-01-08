@@ -1,0 +1,2 @@
+root.left = buildAVLFromSortedArray(arr, start, mid - 1);
+        root.right = buildAVLFromSortedArray(arr, mid + 1, end);
